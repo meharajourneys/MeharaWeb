@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /handlers/
+Disallow: /app.zip
+
+Sitemap: https://meharajourneys.com.au/sitemap.xml

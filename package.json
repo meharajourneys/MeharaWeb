@@ -1,0 +1,12 @@
+{
+  "name": "mehara-journeys-website",
+  "private": true,
+  "scripts": {
+    "build:css": "tailwindcss -c tailwind.config.cjs -i assets/css/tailwind.input.css -o assets/css/tailwind.min.css --minify",
+    "validate": "node validate-site.mjs",
+    "build": "npm run build:css && npm run validate"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.17"
+  }
+}
