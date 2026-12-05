@@ -1,6 +1,7 @@
 :root { --ink:#173f3a; --clay:#c85e3e; --sand:#f4ead8; --sun:#efb94f; }
 html { scroll-behavior:smooth; }
 body { font-family:'DM Sans',sans-serif; color:#173f3a; background:#fffaf1; }
+iframe#nl-badge-frame { display:none; }
 h1,h2,h3,.serif { font-family:'Playfair Display',serif; }
 .nav-link { position:relative; }
 .nav-link::after { content:''; position:absolute; left:0; right:100%; bottom:-5px; height:2px; background:var(--clay); transition:.25s; }
