@@ -82,7 +82,8 @@
             </div>
           </div>
         </aside>
-        <form class="reveal rounded-[2rem] bg-white p-8 shadow-[0_18px_55px_rgba(39,58,49,.10)] lg:p-12" action="../handlers/contact.php" method="post">
+        <form class="reveal rounded-[2rem] bg-white p-8 shadow-[0_18px_55px_rgba(39,58,49,.10)] lg:p-12" name="website-enquiry" method="POST" action="/thank-you.html" data-netlify="true" netlify-honeypot="website">
+          <input type="hidden" name="form-name" value="website-enquiry">
           <input type="text" name="website" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true">
           <div class="grid gap-6 sm:grid-cols-2">
             <label>
@@ -210,11 +211,11 @@
             <legend class="text-xl font-bold">Transport services <span class="font-normal text-ink/50">(optional)</span></legend>
             <p class="mt-1 text-sm text-ink/60">What services are you looking for?</p>
             <div class="mt-4 grid gap-3 sm:grid-cols-2">
-              <label class="service-choice"><input type="checkbox" name="transport_services[]" value="Airport Transfer" data-transport-service="airport"><span>Airport Transfer</span></label>
-              <label class="service-choice"><input type="checkbox" name="transport_services[]" value="Private Driver" data-transport-service="driver"><span>Private Driver</span></label>
-              <label class="service-choice"><input type="checkbox" name="transport_services[]" value="Self-Drive Car Hire"><span>Self-Drive Car Hire</span></label>
-              <label class="service-choice"><input type="checkbox" name="transport_services[]" value="Full Holiday Package"><span>Full Holiday Package</span></label>
-              <label class="service-choice sm:col-span-2"><input type="checkbox" name="transport_services[]" value="Custom Tour"><span>Custom Tour</span></label>
+              <label class="service-choice"><input type="checkbox" name="transport_services" value="Airport Transfer" data-transport-service="airport"><span>Airport Transfer</span></label>
+              <label class="service-choice"><input type="checkbox" name="transport_services" value="Private Driver" data-transport-service="driver"><span>Private Driver</span></label>
+              <label class="service-choice"><input type="checkbox" name="transport_services" value="Self-Drive Car Hire"><span>Self-Drive Car Hire</span></label>
+              <label class="service-choice"><input type="checkbox" name="transport_services" value="Full Holiday Package"><span>Full Holiday Package</span></label>
+              <label class="service-choice sm:col-span-2"><input type="checkbox" name="transport_services" value="Custom Tour"><span>Custom Tour</span></label>
             </div>
             <div class="conditional-fields hidden" data-transport-fields="airport">
               <h3 class="mb-5 text-xl">Airport transfer details</h3>
@@ -265,47 +266,47 @@
               </div>
               <div class="activity-grid">
                 <label class="activity-card">
-                  <input type="checkbox" name="activities[]" value="Beaches &amp; Relaxation">
+                  <input type="checkbox" name="activities" value="Beaches &amp; Relaxation">
                   <img src="../assets/img/beach.jpg" alt="Palm-lined beach on Sri Lanka's coast">
                   <span>Beaches &amp; Relaxation</span>
                 </label>
                 <label class="activity-card">
-                  <input type="checkbox" name="activities[]" value="Ancient Heritage">
+                  <input type="checkbox" name="activities" value="Ancient Heritage">
                   <img src="../assets/img/activities/ancient-heritage.jpg" alt="Ancient palace ruins at Sigiriya in Sri Lanka">
                   <span>Ancient Heritage</span>
                 </label>
                 <label class="activity-card">
-                  <input type="checkbox" name="activities[]" value="Tea &amp; Plantations">
+                  <input type="checkbox" name="activities" value="Tea &amp; Plantations">
                   <img src="../assets/img/classic-ceylon-tea.jpg" alt="Tea plantations across Sri Lanka's hill country">
                   <span>Tea &amp; Plantations</span>
                 </label>
                 <label class="activity-card">
-                  <input type="checkbox" name="activities[]" value="Wildlife Safaris">
+                  <input type="checkbox" name="activities" value="Wildlife Safaris">
                   <img src="../assets/img/activities/safari.jpg" alt="Elephants seen on safari in Sri Lanka">
                   <span>Wildlife Safaris</span>
                 </label>
                 <label class="activity-card">
-                  <input type="checkbox" name="activities[]" value="Hiking &amp; Nature">
+                  <input type="checkbox" name="activities" value="Hiking &amp; Nature">
                   <img src="../assets/img/activities/hiking.jpg" alt="Hiking through Sri Lanka's mountain country">
                   <span>Hiking &amp; Nature</span>
                 </label>
                 <label class="activity-card">
-                  <input type="checkbox" name="activities[]" value="Surfing">
+                  <input type="checkbox" name="activities" value="Surfing">
                   <img src="../assets/img/activities/surfing.jpg" alt="Surfer riding an ocean wave">
                   <span>Surfing</span>
                 </label>
                 <label class="activity-card">
-                  <input type="checkbox" name="activities[]" value="Kite Surfing">
+                  <input type="checkbox" name="activities" value="Kite Surfing">
                   <img src="../assets/img/activities/kite-surfing.jpg" alt="Kite surfer gliding across tropical water">
                   <span>Kite Surfing</span>
                 </label>
                 <label class="activity-card">
-                  <input type="checkbox" name="activities[]" value="Whale Watching">
+                  <input type="checkbox" name="activities" value="Whale Watching">
                   <img src="../assets/img/activities/blue-whale-sri-lanka.jpg" alt="Blue whale raising its tail in the Indian Ocean near Sri Lanka">
                   <span>Whale Watching</span>
                 </label>
                 <label class="activity-card">
-                  <input type="checkbox" name="activities[]" value="Food &amp; Culinary Experiences">
+                  <input type="checkbox" name="activities" value="Food &amp; Culinary Experiences">
                   <img src="../assets/img/activities/food-culinary.jpg" alt="Traditional Sri Lankan rice and curry meal">
                   <span>Food &amp; Culinary Experiences</span>
                 </label>

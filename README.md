@@ -7,10 +7,10 @@ Production-ready website for tailor-made Sri Lanka journeys.
 From the project directory:
 
 ```bash
-php -S 127.0.0.1:8000
+python3 -m http.server 8000
 ```
 
-Open `http://127.0.0.1:8000/`. PHP is required only for the contact form.
+Open `http://127.0.0.1:8000/`. Form submissions only work on the deployed Netlify site (Netlify Forms), not in a plain local server.
 
 ## Build and validate
 
@@ -29,12 +29,12 @@ Upload these items to the public web root:
 
 - `index.html`
 - `404.html`
+- `thank-you.html`
 - `robots.txt`
 - `sitemap.xml`
 - `assets/`
 - `pages/`
-- `handlers/`
 
-Do not publish `node_modules/`, the source/build files, or archive files. Configure the web server to use `/404.html` for missing pages, redirect HTTP and `www` traffic to `https://meharajourneys.com.au`, and ensure PHP `mail()` is configured for contact-form delivery.
+Do not publish `node_modules/`, the source/build files, or archive files. The site is hosted on Netlify. The enquiry forms (`website-enquiry` on the contact page and `transport-quote` on the home page) use Netlify Forms — there is no PHP handler. In the Netlify dashboard, make sure form detection is enabled (Site configuration → Forms) and add an email notification for each form to `hello@meharajourneys.com.au` (Forms → form name → Notifications), otherwise submissions are only stored in Netlify and no email is sent. Google Workspace handles the `hello@` mailbox; Netlify only sends the notification to it.
 
 After launch, verify the contact form and submit `https://meharajourneys.com.au/sitemap.xml` in Google Search Console.

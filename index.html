@@ -250,7 +250,8 @@
               <button class="activity-close" type="button" data-transport-close aria-label="Close transport enquiry">&times;</button>
             </div>
             <p class="mt-4 text-ink/65">Tell us what you need and we’ll customise your transport to suit your route, budget and schedule.</p>
-            <form class="mt-6" action="handlers/contact.php" method="post">
+            <form class="mt-6" name="transport-quote" method="POST" action="/thank-you.html" data-netlify="true" netlify-honeypot="website">
+              <input type="hidden" name="form-name" value="transport-quote">
               <input type="hidden" name="form_type" value="transport_only">
               <input type="text" name="website" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true">
               <div class="grid gap-4 sm:grid-cols-3">
@@ -261,11 +262,11 @@
               <fieldset class="mt-6">
                 <legend class="font-semibold">What services are you looking for? *</legend>
                 <div class="mt-3 grid gap-3 sm:grid-cols-2">
-                  <label class="service-choice"><input type="checkbox" name="transport_services[]" value="Airport Transfer" data-transport-service="airport"><span>Airport Transfer</span></label>
-                  <label class="service-choice"><input type="checkbox" name="transport_services[]" value="Private Driver" data-transport-service="driver"><span>Private Driver</span></label>
-                  <label class="service-choice"><input type="checkbox" name="transport_services[]" value="Self-Drive Car Hire"><span>Self-Drive Car Hire</span></label>
-                  <label class="service-choice"><input type="checkbox" name="transport_services[]" value="Full Holiday Package"><span>Full Holiday Package</span></label>
-                  <label class="service-choice sm:col-span-2"><input type="checkbox" name="transport_services[]" value="Custom Tour"><span>Custom Tour</span></label>
+                  <label class="service-choice"><input type="checkbox" name="transport_services" value="Airport Transfer" data-transport-service="airport"><span>Airport Transfer</span></label>
+                  <label class="service-choice"><input type="checkbox" name="transport_services" value="Private Driver" data-transport-service="driver"><span>Private Driver</span></label>
+                  <label class="service-choice"><input type="checkbox" name="transport_services" value="Self-Drive Car Hire"><span>Self-Drive Car Hire</span></label>
+                  <label class="service-choice"><input type="checkbox" name="transport_services" value="Full Holiday Package"><span>Full Holiday Package</span></label>
+                  <label class="service-choice sm:col-span-2"><input type="checkbox" name="transport_services" value="Custom Tour"><span>Custom Tour</span></label>
                 </div>
               </fieldset>
               <div class="conditional-fields hidden" data-transport-fields="airport">

@@ -10,7 +10,7 @@ const publishedPages = [
     .sort()
     .map((file) => `pages/${file}`),
 ];
-const checkedPages = [...publishedPages, '404.html'];
+const checkedPages = [...publishedPages, '404.html', 'thank-you.html'];
 const errors = [];
 const values = { titles: new Map(), descriptions: new Map(), canonicals: new Map() };
 
@@ -93,4 +93,4 @@ if (errors.length) {
   process.exit(1);
 }
 
-console.log(`Site validation passed for ${publishedPages.length} indexable pages plus the 404 page.`);
+console.log(`Site validation passed for ${publishedPages.length} indexable pages plus utility pages.`);

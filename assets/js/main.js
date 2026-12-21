@@ -35,10 +35,10 @@ if(transportServices.length&&transportGroups.length){
   const transportOnlyForm=document.querySelector('input[name="form_type"][value="transport_only"]')?.form;
   if(transportOnlyForm){
     transportOnlyForm.addEventListener('submit',event=>{
-      const selected=[...transportOnlyForm.querySelectorAll('input[name="transport_services[]"]')].some(service=>service.checked);
+      const selected=[...transportOnlyForm.querySelectorAll('input[name="transport_services"]')].some(service=>service.checked);
       if(!selected){event.preventDefault();transportServices[0].setCustomValidity('Please select at least one transport service.');transportServices[0].reportValidity();}
     });
-    transportOnlyForm.querySelectorAll('input[name="transport_services[]"]').forEach(service=>service.addEventListener('change',()=>transportServices[0].setCustomValidity('')));
+    transportOnlyForm.querySelectorAll('input[name="transport_services"]').forEach(service=>service.addEventListener('change',()=>transportServices[0].setCustomValidity('')));
   }
   if(new URLSearchParams(location.search).has('transport'))document.getElementById('transport-services')?.classList.add('transport-highlight');
 }
