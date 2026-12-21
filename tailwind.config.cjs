@@ -1,8 +1,7 @@
 module.exports = {
   content: [
-    './index.html',
+    './*.html',
     './pages/**/*.html',
-    './handlers/**/*.php',
     './assets/js/**/*.js',
   ],
   theme: {
